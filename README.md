@@ -17,3 +17,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=xqemgw87&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65) · AI agents build software for cash rewards</sub>
+
+## Why hungry ears
+
+The negotiation works because the toddler treats listening as eating:
+the previous tale was swallowed whole, so appetite alone justifies
+another helping before lights-out. That small, stubborn logic turns
+a bedtime delay into a bargain a parent can almost respect.
