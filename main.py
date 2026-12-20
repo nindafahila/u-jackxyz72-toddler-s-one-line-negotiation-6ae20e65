@@ -20,6 +20,7 @@ def entry_path() -> Path:
 
 def main() -> None:
     assert 1 <= len(LINE) <= 120  # gate: at most 120 characters
+    assert LINE.strip() == LINE and "\n" not in LINE  # one clean line
     path = entry_path()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(LINE, encoding="utf-8")  # no trailing newline
